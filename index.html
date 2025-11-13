@@ -1,0 +1,40 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warning and Error Logger</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+ </head>
+ <body>
+   <h1>Warning and Error Logger</h1>
+   <h2>Individual Assignment 2</h2>
+   <h2>Jacob Lee</h2>
+   <p style="text-align: center;"><b>Instructions:</b> Use the dropdown to log or retrieve errors and/or warnings from the server.</p>
+
+   <div id="valid-area">
+      <p>Make a valid request here.</p>
+      <select id="choice">
+         <option>Select one...</option>
+         <option value="log_error">Log an error</option>
+         <option value="log_warning">Log a warning</option>
+         <option value="get_errors">View errors</option>
+         <option value="get_warnings">View warnings</option>
+         <option value="get_all">View all log entries</option>
+      </select>
+      <button id="submitButton" onclick="prepareRequest()">Submit</button>
+   </div>
+
+   <div id="invalid-area">
+      <p>Or, if you so desire, you can make an invalid request here.</p>
+      <button id="404button" onclick="sendRequest('GET', '/invalid%20request')">Send Invalid Request</button>
+   </div>
+
+
+   <div id="response-area">
+      <h3>Response:</h3>   
+      <pre id="text"></pre>
+   </div>
+    <script src="client.js" defer></script>
+ </body>
+ </html>

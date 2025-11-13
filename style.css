@@ -1,0 +1,31 @@
+body {
+    background-color: #f9eedd;
+    margin-left: 320px;
+    margin-right: 320px;
+}
+
+h1,h2 {
+    color: darkslategray;
+    text-align: center;
+}
+
+#valid-area {
+    border: 2px solid darkslategray;
+    padding: 20px;
+    margin: 20px;
+    float:left;
+}
+
+#invalid-area {
+    border: 2px solid darkslategray;
+    padding: 20px;
+    margin: 20px;
+    float:right;
+}
+
+#response-area {
+    border: 2px solid darkslategray;
+    padding: 20px;
+    margin: 20px;
+    clear:both;
+}
